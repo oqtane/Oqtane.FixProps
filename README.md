@@ -1,6 +1,6 @@
 # Oqtane.FixProps
 
-Command line utility for fixing props files during packaging. Essentially this utility converts assembly-based props files into package-based props files. 
+Command line utility for fixing *.props files during packaging. Essentially this utility converts assembly-based props files into package-based props files. 
 
 props can be added to a *.nuspec using the following approach:
 
