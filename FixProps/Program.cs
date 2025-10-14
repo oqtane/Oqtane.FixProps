@@ -11,7 +11,7 @@
                 var projects = new string[] { "Client", "Server" };
                 var projectName = Directory.GetParent(currentFolder)?.Name;
                 // uses release assets - not debug
-                var propsFolder = "obj/Release/net9.0/staticwebassets";
+                var propsFolder = $"obj/Release/net{Environment.Version.Major}.0/staticwebassets";
                 foreach (var project in projects)
                 {
                     var folderPath = currentFolder + $"/../{project}/{propsFolder}";
@@ -31,7 +31,7 @@
             }
             else
             {
-                Console.WriteLine("This utility is expected to be run from the Package folder within an Oqtane extension project");
+                Console.WriteLine("This utility is expected to be run from the Package folder within an Oqtane module or theme project");
             }
         }
 
